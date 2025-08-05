@@ -1,0 +1,41 @@
+📧 Email Header Analysis Summary
+Analyzed Using: MxToolbox Email Header Analyzer
+Date of Analysis: 28 July 2025
+Email From: Eraser shin@eraser.io
+Subject: Eraser Update v5.3 – BPMN diagrams
+To: shashankmidasala@gmail.com
+
+✅ Authentication Results:
+SPF (Sender Policy Framework): ✅ Pass
+
+DKIM (DomainKeys Identified Mail): ❌ Fail (for eraser.io)
+
+DMARC (Domain-based Message Authentication, Reporting & Conformance): ❌ Not Compliant
+
+🛠 Relay & Source Details:
+Originating IP: 77.32.148.38 (hl.d.sender-sib.com)
+
+Sending Service: Brevo (Sendinblue)
+
+SMTP Delay: 0 seconds
+
+Blacklist Status: Not blacklisted
+
+📜 DKIM Records:
+eraser.io → brevo2: Signature found, but authentication failed
+
+mailin.fr → mail: Signature passed
+
+🛑 Security Observations:
+Even though SPF and one DKIM signature passed, DMARC failed.
+
+Failing DKIM for the main domain (eraser.io) means the email may have been altered.
+
+These mismatches can be signs of:
+
+Poorly configured marketing tools (e.g., Brevo)
+
+Or potential spoofing attempts
+
+🔍 Verdict:
+Suspicious — While not outright malicious, the DKIM failure and DMARC issues make this message phishy. Avoid clicking any links unless you're absolutely sure about the sender.
